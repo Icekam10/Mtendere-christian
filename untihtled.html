@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mtendere Christian Secondary School | Academic Excellence</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --univ-navy: #002147;
+            --univ-crimson: #a50034;
+            --univ-gold: #c5b358;
+            --light-grey: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Times New Roman', Times, serif; margin: 0; background: var(--white); color: #333; line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Georgia', serif; color: var(--univ-navy); }
+
+        /* --- Utility & Navigation --- */
+        .utility-bar { background: #00152e; color: white; padding: 10px 10%; display: flex; justify-content: space-between; font-size: 12px; text-transform: uppercase; }
+        
+        header {
+            background: white; padding: 20px 10%; display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 4px solid var(--univ-crimson); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .brand h1 { margin: 0; font-size: 24px; }
+        .brand p { margin: 0; font-size: 12px; color: var(--univ-crimson); font-weight: bold; letter-spacing: 1px; }
+
+        nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
+        nav a { text-decoration: none; color: var(--univ-navy); font-weight: bold; font-size: 14px; transition: 0.3s; }
+        nav a:hover { color: var(--univ-crimson); }
+
+        /* --- Hero --- */
+        .hero {
+            height: 60vh; background: linear-gradient(rgba(0,33,71,0.7), rgba(0,33,71,0.7)), url('https://images.unsplash.com/photo-1523050335456-adabc2c49745?q=80&w=2070');
+            background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+        }
+        .hero h2 { font-size: 45px; color: white; margin: 0; }
+
+        /* --- Global Layout --- */
+        .section { padding: 80px 10%; }
+        .bg-light { background: var(--light-grey); }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 32px; position: relative; padding-bottom: 10px; }
+        .section-title h2::after { content: ''; width: 60px; height: 3px; background: var(--univ-crimson); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 30px; border-radius: 4px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 4px solid var(--univ-navy); }
+
+        /* --- Tables --- */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+        table th { background: var(--univ-navy); color: white; padding: 15px; text-align: left; }
+        table td { padding: 12px; border: 1px solid #ddd; }
+        table tr:nth-child(even) { background: #f9f9f9; }
+
+        /* --- Footer --- */
+        footer { background: #0e0e0e; color: #bbb; padding: 60px 10% 20px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
+        .footer-col h4 { color: white; margin-bottom: 20px; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .bottom-bar { text-align: center; border-top: 1px solid #222; padding-top: 20px; margin-top: 40px; font-size: 12px; }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; }
+            nav ul { margin-top: 20px; flex-wrap: wrap; justify-content: center; }
+            .hero h2 { font-size: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="utility-bar">
+        <div><i class="fas fa-bullhorn"></i> 2026 Admissions: Apply by March 31st</div>
+        <div>Portal Login | Student Mail | Library</div>
+    </div>
+
+    <header>
+        <div class="brand">
+            <h1>MTENDERE CHRISTIAN</h1>
+            <p>ESTABLISHED IN EXCELLENCE</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Developing Visionary Leaders</h2>
+            <p style="font-size: 20px; font-style: italic;">A center for academic rigor and spiritual growth in Malawi.</p>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="grid">
+            <div>
+                <h2>Principal’s Welcome</h2>
+                <p>Welcome to Mtendere Christian Secondary School. Our institution stands as a beacon of hope and excellence in Blantyre. We are committed to fostering an environment where every student is challenged to reach their full potential academically while being grounded in Christian values.</p>
+                <p>Our dedicated staff works tirelessly to ensure that your child is not just a student, but a future leader of this nation.</p>
+            </div>
+            <div class="card" style="border-top-color: var(--univ-crimson);">
+                <h3>Our Mission</h3>
+                <p>To provide high-quality secondary education grounded in Christian values that develops academic excellence, discipline, and responsible citizenship.</p>
+                <h3>Our Vision</h3>
+                <p>To be a leading Christian secondary school producing well-educated, disciplined, and morally upright graduates.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="academics">
+        <div class="section-title">
+            <h2>Academic Departments</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-flask fa-2x" style="color: var(--univ-crimson);"></i>
+                <h3>Sciences</h3>
+                <p>Physics, Chemistry, Biology, and Agriculture. We focus on laboratory-based learning and inquiry.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-calculator fa-2x" style="color: var(--univ-crimson);"></i>
+                <h3>Mathematics</h3>
+                <p>From core arithmetic to advanced calculus, preparing students for engineering and finance pathways.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-book-open fa-2x" style="color: var(--univ-crimson);"></i>
+                <h3>Humanities</h3>
+                <p>Bible Knowledge, Social Studies, and History. Building a strong moral and cultural foundation.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="admissions">
+        <div class="section-title">
+            <h2>Admissions & Fees</h2>
+        </div>
+        <p>Mtendere Christian Secondary School admits students based on merit and a commitment to our code of conduct.</p>
+        
+        <h3>2026 Fee Structure</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Description</th>
+                    <th>Form 1 & 2 (Per Term)</th>
+                    <th>Form 3 & 4 (Per Term)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tuition Fees</td>
+                    <td>MK [Amount]</td>
+                    <td>MK [Amount]</td>
+                </tr>
+                <tr>
+                    <td>Development Fund</td>
+                    <td>MK [Amount]</td>
+                    <td>MK [Amount]</td>
+                </tr>
+                <tr>
+                    <td>Examination Fees</td>
+                    <td>Included</td>
+                    <td>MK [Amount]</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><small>*Fees are subject to change. Please contact the bursar's office for official invoices.</small></p>
+    </section>
+
+    <section class="section bg-light" id="news">
+        <div class="section-title">
+            <h2>Latest News & Events</h2>
+        </div>
+        <div class="grid">
+            <div class="card" style="border-top:none; border-bottom: 4px solid var(--univ-gold);">
+                <span style="color: var(--univ-crimson); font-weight: bold;">Feb 25, 2026</span>
+                <h4>Inter-School Debate Trophy</h4>
+                <p>Join us this Friday as our senior debate team takes on regional rivals.</p>
+            </div>
+            <div class="card" style="border-top:none; border-bottom: 4px solid var(--univ-gold);">
+                <span style="color: var(--univ-crimson); font-weight: bold;">Mar 10, 2026</span>
+                <h4>Annual Science Fair</h4>
+                <p>Student projects from the Science Department will be on display for parents.</p>
+            </div>
+            <div class="card" style="border-top:none; border-bottom: 4px solid var(--univ-gold);">
+                <span style="color: var(--univ-crimson); font-weight: bold;">April 02, 2026</span>
+                <h4>Easter Youth Fellowship</h4>
+                <p>A time of spiritual reflection and community building for all students.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Blantyre, Southern Region, Malawi</p>
+                <p><i class="fas fa-phone"></i> +265 888 000 000</p>
+                <p><i class="fas fa-envelope"></i> admin@mtenderechristian.mw</p>
+            </div>
+            <div class="footer-col">
+                <h4>Academic Links</h4>
+                <ul style="list-style:none; padding:0;">
+                    <li><a href="#" style="color:#bbb;">JCE Results</a></li>
+                    <li><a href="#" style="color:#bbb;">MSCE Results</a></li>
+                    <li><a href="#" style="color:#bbb;">Student Handbook</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect With Us</h4>
+                <p>Follow us on social media for daily updates on student life and school achievements.</p>
+                <div style="font-size: 20px; display: flex; gap: 15px;">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            &copy; 2026 Mtendere Christian Secondary School. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
